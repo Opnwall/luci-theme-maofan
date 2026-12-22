@@ -141,7 +141,7 @@ function formatLastSeen(ts, nowSec) {
 	return days + ' 天前 · ' + (d.getMonth() + 1) + '-' + d.getDate();
 }
 
-/* ---- Device vendor (OUI) icons, ported to MaoFan v1.3.0 (721ab75) ---- */
+/* ---- Device vendor (OUI) icons, ported to MaoFan v1.3.2 (b462e42b) ---- */
 var vendorDatabase;
 var vendorLabels = {};
 
